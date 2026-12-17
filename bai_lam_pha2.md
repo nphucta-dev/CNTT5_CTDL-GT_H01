@@ -25,7 +25,7 @@ Giảm `_size` đúng một lần và trả về `True` ngay sau khi gỡ node. 
 
 ```text
 ..                                                                       [100%]
-2 passed in 0.02s
+2 passed in 0.03s
 ```
 
 ## 4.8. Kiểm chứng và phân tích
