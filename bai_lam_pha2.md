@@ -5,7 +5,7 @@
 - **Lớp:** CNTT5
 - **Link repository:** https://github.com/nphucta-dev/CNTT5_CTDL-GT_H01
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT (Codex)
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** <https://chatgpt.com/share/6b23522a-2188-83ec-b71c-db0195f8792d>
 
 ## 4.6. Khách tiêm rời hàng chờ
 
